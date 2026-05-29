@@ -1,0 +1,18 @@
+[
+  {
+    "stator_id": 1,
+    "center_px": [
+      303,
+      305
+    ],
+    "radius_px": 218,
+    "rotation_angle_deg": 3.0,
+    "least_squares_error": 1.0775645971298218,
+    "score": 1.0775645971298218,
+    "is_reliable": false,
+    "warning": "Goc xoay khong dang tin cay (mse cao)",
+    "X_robot": null,
+    "Y_robot": null,
+    "theta_robot": null
+  }
+]
